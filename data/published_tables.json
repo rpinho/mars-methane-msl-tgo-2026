@@ -1,0 +1,110 @@
+{
+  "provenance": {
+    "webster2018": "Webster et al. (2018), Science 360(6393), 1093-1096, Table 1 (HAL OA PDF: insu-01887409v1)",
+    "webster2015": "Webster et al. (2015), Science 347(6220), 415-417 (direct-ingest low & high spike groups)",
+    "webster2021": "Webster et al. (2021), A&A 650, A166 (day-night campaign & June 2019 Sol 2442 spike)",
+    "zenodo21431241": "Webster, C. R. (Zenodo 21431241), TLS-CH4_EnrichmentResults_Zenodo_RedoNov2026.xlsx (22 enriched sols, Sol 573-4101, L2 Full & Empty cell point-by-point data)",
+    "korablev2019": "Korablev et al. (2019), Nature 568, 517-520 (TGO ACS/NOMAD global upper limit 50 pptv)",
+    "montmessin2021": "Montmessin et al. (2021), A&A 650, A140 (HAL OA PDF: insu-03225669v2; TGO ACS annual mean upper limit 20 pptv, 9 near-Gale occultations, post-2019-spike orbit 7067)",
+    "knutsen2021": "Knutsen et al. (2021), Icarus 357, 114266 (TGO NOMAD best upper limit 61 pptv)"
+  },
+  "webster2018_table1": [
+    {"sol": 573.08, "date": "2014-03-17", "ls_deg": 103.48, "p_mult": 0.970, "ch4_ppbv": 0.419, "sem_ppbv": 0.089},
+    {"sol": 684.06, "date": "2014-07-09", "ls_deg": 158.61, "p_mult": 0.877, "ch4_ppbv": 0.653, "sem_ppbv": 0.121},
+    {"sol": 965.99, "date": "2015-04-25", "ls_deg": 331.57, "p_mult": 1.003, "ch4_ppbv": 0.609, "sem_ppbv": 0.088},
+    {"sol": 1086.06, "date": "2015-08-26", "ls_deg": 32.81, "p_mult": 1.050, "ch4_ppbv": 0.241, "sem_ppbv": 0.053},
+    {"sol": 1169.02, "date": "2015-11-19", "ls_deg": 70.57, "p_mult": 1.062, "ch4_ppbv": 0.235, "sem_ppbv": 0.076},
+    {"sol": 1322.00, "date": "2016-04-24", "ls_deg": 142.46, "p_mult": 0.881, "ch4_ppbv": 0.502, "sem_ppbv": 0.097},
+    {"sol": 1451.06, "date": "2016-09-04", "ls_deg": 216.58, "p_mult": 1.007, "ch4_ppbv": 0.500, "sem_ppbv": 0.078},
+    {"sol": 1527.06, "date": "2016-11-21", "ls_deg": 265.78, "p_mult": 1.076, "ch4_ppbv": 0.357, "sem_ppbv": 0.104},
+    {"sol": 1579.00, "date": "2017-01-13", "ls_deg": 298.76, "p_mult": 1.036, "ch4_ppbv": 0.246, "sem_ppbv": 0.069},
+    {"sol": 1709.00, "date": "2017-05-27", "ls_deg": 10.84, "p_mult": 1.020, "ch4_ppbv": 0.319, "sem_ppbv": 0.098}
+  ],
+  "direct_ingest_spikes": {
+    "monitoring_span_sols": 4101.0,
+    "monitoring_span_my": 6.134,
+    "spikes": [
+      {
+        "event_id": "2013_2014_plume",
+        "sol_start": 466.0,
+        "sol_end": 526.0,
+        "duration_sols": 60.0,
+        "peak_ppbv": 9.34,
+        "peak_sem_ppbv": 2.16,
+        "mean_ppbv": 7.19,
+        "mean_sem_ppbv": 1.03,
+        "n_elevated_runs": 4,
+        "source": "Webster et al. (2015)"
+      },
+      {
+        "event_id": "2019_june_spike",
+        "sol_start": 2442.16,
+        "sol_end": 2446.08,
+        "duration_sols": 4.0,
+        "peak_ppbv": 21.0,
+        "peak_sem_ppbv": 2.0,
+        "mean_ppbv": 19.0,
+        "mean_sem_ppbv": 2.0,
+        "n_elevated_runs": 1,
+        "source": "Webster et al. (2021); Montmessin et al. (2021)"
+      }
+    ],
+    "low_direct_ingest_group_2015": {
+      "n_runs": 6,
+      "mean_ppbv": 0.89,
+      "ci95_ppbv": 1.96
+    }
+  },
+  "tgo_upper_limits": [
+    {
+      "id": "korablev2019_global",
+      "instrument": "TGO ACS/NOMAD",
+      "scope": "global_mean",
+      "ls_range_deg": [163.0, 241.0],
+      "altitude_km": 15.0,
+      "upper_limit_1sigma_ppbv": 0.050,
+      "best_local_1sigma_ppbv": 0.012,
+      "source": "Korablev et al. (2019), Nature 568, 517"
+    },
+    {
+      "id": "montmessin2021_global",
+      "instrument": "TGO ACS",
+      "scope": "global_annual_mean",
+      "ls_range_deg": [0.0, 360.0],
+      "altitude_km": 15.0,
+      "upper_limit_1sigma_ppbv": 0.020,
+      "best_below_5km_1sigma_ppbv": 0.010,
+      "source": "Montmessin et al. (2021), A&A 650, A140"
+    },
+    {
+      "id": "montmessin2021_near_gale_best",
+      "instrument": "TGO ACS",
+      "scope": "near_gale_328km",
+      "ls_deg": 126.0,
+      "distance_km": 328.0,
+      "altitude_km": 11.0,
+      "upper_limit_1sigma_ppbv": 0.100,
+      "range_near_gale_ppbv": [0.100, 0.450],
+      "n_near_gale_occultations": 9,
+      "source": "Montmessin et al. (2021), A&A 650, A140, Fig. 9"
+    },
+    {
+      "id": "montmessin2021_post_2019_spike",
+      "instrument": "TGO ACS",
+      "scope": "post_spike_orbit_7067",
+      "days_after_spike": 4.0,
+      "distance_km": 2000.0,
+      "upper_limit_1sigma_ppbv": 0.013,
+      "source": "Montmessin et al. (2021), A&A 650, A140, Sec. 4"
+    },
+    {
+      "id": "knutsen2021_nomad_best",
+      "instrument": "TGO NOMAD",
+      "scope": "global_best_bin",
+      "ls_deg": 13.12,
+      "altitude_km": 18.8,
+      "upper_limit_1sigma_ppbv": 0.061,
+      "source": "Knutsen et al. (2021), Icarus 357, 114266, Table 2"
+    }
+  ]
+}

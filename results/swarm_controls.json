@@ -1,0 +1,45 @@
+{
+  "total_injections": 2500,
+  "total_nulls": 2000,
+  "elapsed_sec": 38.75,
+  "all_passed": true,
+  "gates": {
+    "I1_seasonal_amp": {
+      "median_rel_bias": 0.0009286545798925085,
+      "pearson_r": 0.9551164718906544,
+      "pass": true
+    },
+    "I2_diurnal_detection": {
+      "n_subset": 576,
+      "detection_rate_lnB_gt_5": 1.0,
+      "pass": true
+    },
+    "I3_plume_rate_recovery": {
+      "median_rel_err_lambda": 0.21562811501004284,
+      "yonly_det_rate_lam_ge_1": 0.8576388888888888,
+      "joint_det_rate_lam_ge_1": 1.0,
+      "pass": true
+    },
+    "I4_discrimination_A_vs_C": {
+      "A_over_C_rate_lnB_gt_2": 1.0,
+      "C_over_A_rate_lnB_gt_2": 1.0,
+      "pass": true
+    },
+    "N1_const_null_FPR_A": {
+      "fpr_lnB_gt_5": 0.0,
+      "pass": true
+    },
+    "N2_scrambled_Ls_FPR": {
+      "fpr_lnB_gt_5": 0.0,
+      "pass": true
+    },
+    "N3_const_null_FPR_B": {
+      "fpr_lnB_gt_5": 0.001,
+      "pass": true
+    },
+    "N4_nuisance_absorption_FPR": {
+      "fpr_lnB_AC_over_C_gt_5": 0.0,
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,1264 @@
+{
+  "primary_22sols_emp_sem": {
+    "n_obs": 22,
+    "n_day": 3,
+    "n_night": 19,
+    "weighted_mean_night_ppbv": 0.784381164784796,
+    "weighted_mean_day_ppbv": 0.1023336457840293,
+    "M0_zero": {
+      "logZ": -6572.462004541808,
+      "chi2": 13196.63243000756,
+      "n": 22
+    },
+    "M0_const": {
+      "logZ": -6109.157918807598,
+      "c0_mean": 0.746471130940203,
+      "c0_sd": 0.024420154735302867,
+      "c0_map": 0.7465201465201465
+    },
+    "M0_const_TGO50": {
+      "logZ": -6199.24506060386,
+      "c0_mean": 0.6027036573093866,
+      "c0_sd": 0.021942889528802325,
+      "c0_map": 0.6029304029304029
+    },
+    "M0_const_TGO20": {
+      "logZ": -6389.246153710238,
+      "c0_mean": 0.29968411028095,
+      "c0_sd": 0.015472972780172395,
+      "c0_map": 0.2996336996336996
+    },
+    "Model_A": {
+      "logZ": -5942.652188780483,
+      "c0_mean": 0.7439429581273909,
+      "a_s_mean": 0.8305930610909569,
+      "a_s_sd": 0.057281950037687726,
+      "phi_s_deg_mean": 46.24227866669706,
+      "r_dn_geom_mean": 12.792902044917607,
+      "log_r_dn_sd": 0.7566457574759463,
+      "r_dn_q05": 3.878023732985837,
+      "r_dn_q50": 12.551159591840971,
+      "r_dn_q95": 42.36640956718522,
+      "ll_max": -5936.501427844523,
+      "map_params": {
+        "c0": 0.7454954828567826,
+        "a_s": 0.8287847368046641,
+        "phi_s_deg": 47.42708399891853,
+        "r_dn": 11.704836250982346
+      }
+    },
+    "Model_A_night_seasonal": {
+      "logZ": -5944.301161660028,
+      "c0_mean": 0.7439300483932418,
+      "a_s_mean": 0.8314517794971511,
+      "a_s_sd": 0.0569915267128262,
+      "phi_s_deg_mean": 46.29614177374213,
+      "r_dn_geom_mean": 1.0,
+      "log_r_dn_sd": 0.0,
+      "r_dn_q05": 1.0,
+      "r_dn_q50": 1.0,
+      "r_dn_q95": 1.0,
+      "ll_max": -5938.60709009555,
+      "map_params": {
+        "c0": 0.7457729447338718,
+        "a_s": 0.8257926311343908,
+        "phi_s_deg": 45.93057665973902,
+        "r_dn": 1.0
+      }
+    },
+    "Model_B_yonly": {
+      "logZ": -20.71103235941586,
+      "ess": 226.50914023751156,
+      "lambda_mean_my": 6.554811142674161,
+      "lambda_med_my": 4.897859994896793,
+      "lambda_q05_my": 0.26719177480153494,
+      "lambda_q95_my": 17.662750389935905,
+      "c_glob_mean_ppbv": 0.37634737717827427,
+      "c_tail_mean_ppbv": 11.546349027820458,
+      "tau_local_med_sols": 6.627506495074164,
+      "p_hit_mean": 0.06073549203592911,
+      "ll_max": -15.526771225646574
+    },
+    "Model_B_yonly_TGO20": {
+      "logZ": -38.78436687558684,
+      "ess": 72.56636329550392,
+      "lambda_mean_my": 14.723396975492989,
+      "lambda_med_my": 15.462680104329621,
+      "lambda_q05_my": 8.293189487629895,
+      "lambda_q95_my": 19.613571961222,
+      "c_glob_mean_ppbv": 0.01849633088237506,
+      "c_tail_mean_ppbv": 1.4875538118160199,
+      "tau_local_med_sols": 108.0824366801456,
+      "p_hit_mean": 0.8721177609672721,
+      "ll_max": -29.90941576357178
+    },
+    "Model_B_joint_eff1": {
+      "logZ": -58.95148593565252,
+      "ess": 17.790606402642243,
+      "lambda_mean_my": 1.9518585582381656,
+      "lambda_med_my": 1.892974901718039,
+      "lambda_q05_my": 1.1907045804140657,
+      "lambda_q95_my": 2.7183364141939537,
+      "c_glob_mean_ppbv": 0.03803715023261996,
+      "c_tail_mean_ppbv": 1.9639364682743439,
+      "tau_local_med_sols": 140.12058994910728,
+      "p_hit_mean": 0.32665259549926506,
+      "ll_max": -48.63083343166451
+    },
+    "Model_B_joint_eff05": {
+      "logZ": -52.55318480877672,
+      "ess": 18.066978978052312,
+      "lambda_mean_my": 3.3176129927099876,
+      "lambda_med_my": 3.2859499840900614,
+      "lambda_q05_my": 2.2286674572857397,
+      "lambda_q95_my": 4.694255751497961,
+      "c_glob_mean_ppbv": 0.02796467552223282,
+      "c_tail_mean_ppbv": 1.7957800784127393,
+      "tau_local_med_sols": 140.5339946786301,
+      "p_hit_mean": 0.48152773993978637,
+      "ll_max": -42.50420978530794
+    },
+    "Model_C_pure": {
+      "logZ": -6006.907340691262,
+      "beta_post": [
+        0.8311342508136922,
+        -0.141283468456756,
+        -0.07579865920493893,
+        -0.10220300385354276,
+        -0.18197838173994205,
+        0.1346718928138569,
+        -0.21745108696793886
+      ],
+      "beta_sd": [
+        0.025896620258306375,
+        0.028577208513600502,
+        0.027299563649890928,
+        0.030244880702171874,
+        0.032053589008504,
+        0.029182309258442257,
+        0.020979508334607294
+      ],
+      "chi2": 12021.715683475593,
+      "dof": 15,
+      "r2_weighted": 0.019615056492709226,
+      "covariate_names": [
+        "intercept",
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_C_zero_offset": {
+      "logZ": -6518.276179447452,
+      "beta_post": [
+        0.03150003982653542,
+        -0.05881957037122313,
+        -0.06380699202153686,
+        -0.31090018519632273,
+        -0.024953765647475465,
+        -0.14020190120465945
+      ],
+      "beta_sd": [
+        0.02806552171258719,
+        0.027294437070855875,
+        0.030221210380659284,
+        0.03180088903159301,
+        0.028755348177684638,
+        0.020840978743762912
+      ],
+      "chi2": 13052.488342829454,
+      "dof": 16,
+      "r2_weighted": -0.06444565680452419,
+      "covariate_names": [
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_AC_joint": {
+      "logZ": -5570.4170127746165,
+      "c0_mean": 1.0025910605656345,
+      "a_s_mean": 0.9835358139369064,
+      "r_dn_geom_mean": 26.886592102678122
+    },
+    "bayes_factors": {
+      "lnB_A_over_M0zero": 629.8098157613249,
+      "lnB_A_over_M0const": 166.50573002711553,
+      "lnB_A_over_B_yonly": -5921.941156421067,
+      "lnB_A_over_Cpure": 64.2551519107792,
+      "lnB_A_over_Czero": 575.6239906669689,
+      "lnB_AC_over_Cpure": 436.4903279166456,
+      "lnB_AC_over_A": 372.2351760058664,
+      "lnB_B_yonly_over_M0const": 6088.446886448182,
+      "lnB_Cpure_over_M0const": 102.25057811633633,
+      "lnB_A_night_seas_over_M0const_night": 146.54871663702033,
+      "lnB_M0zero_over_M0const_with_TGO20": -183.2158508315697,
+      "lnB_M0zero_over_M0const_with_TGO50": -373.2169439379477
+    }
+  },
+  "background_21sols_no_sol2442": {
+    "n_obs": 21,
+    "n_day": 3,
+    "n_night": 18,
+    "weighted_mean_night_ppbv": 0.39661994908114345,
+    "weighted_mean_day_ppbv": 0.1023336457840293,
+    "M0_zero": {
+      "logZ": -126.35608753567601,
+      "chi2": 302.8437963334097,
+      "n": 21
+    },
+    "M0_const": {
+      "logZ": -11.387907962662151,
+      "c0_mean": 0.37996064063886487,
+      "c0_sd": 0.024644618627964902,
+      "c0_map": 0.3802197802197802
+    },
+    "M0_const_TGO50": {
+      "logZ": -34.72701442434446,
+      "c0_mean": 0.30569436730552,
+      "c0_sd": 0.022105305154462903,
+      "c0_map": 0.3054945054945055
+    },
+    "M0_const_TGO20": {
+      "logZ": -83.50755966667239,
+      "c0_mean": 0.15087424017417936,
+      "c0_sd": 0.015529602667696788,
+      "c0_map": 0.1509157509157509
+    },
+    "Model_A": {
+      "logZ": -6.139897533703454,
+      "c0_mean": 0.4012563257764682,
+      "a_s_mean": 0.2773858581809556,
+      "a_s_sd": 0.09601286775692344,
+      "phi_s_deg_mean": 199.79950426227322,
+      "r_dn_geom_mean": 8.414172379741613,
+      "log_r_dn_sd": 0.9529846441602091,
+      "r_dn_q05": 1.9719048109747945,
+      "r_dn_q50": 7.9434333882559445,
+      "r_dn_q95": 40.46726049741003,
+      "ll_max": -2.262128286306471,
+      "map_params": {
+        "c0": 0.4041446000476529,
+        "a_s": 0.2992668738588691,
+        "phi_s_deg": 198.16804233938456,
+        "r_dn": 4.705869982892066
+      }
+    },
+    "Model_A_night_seasonal": {
+      "logZ": -7.992045715411863,
+      "c0_mean": 0.40164396864373975,
+      "a_s_mean": 0.27773943431887727,
+      "a_s_sd": 0.09593272704202817,
+      "phi_s_deg_mean": 199.46953695877468,
+      "r_dn_geom_mean": 1.0,
+      "log_r_dn_sd": 0.0,
+      "r_dn_q05": 1.0,
+      "r_dn_q50": 1.0,
+      "r_dn_q95": 1.0,
+      "ll_max": -4.450558362322232,
+      "map_params": {
+        "c0": 0.40404618673264925,
+        "a_s": 0.29718814324587584,
+        "phi_s_deg": 199.07096341252327,
+        "r_dn": 1.0
+      }
+    },
+    "Model_B_yonly": {
+      "logZ": -4.820683779256953,
+      "ess": 83.57526431131315,
+      "lambda_mean_my": 12.599931247549728,
+      "lambda_med_my": 12.780506537307186,
+      "lambda_q05_my": 4.715627643075624,
+      "lambda_q95_my": 18.929763727261957,
+      "c_glob_mean_ppbv": 0.23632128111809791,
+      "c_tail_mean_ppbv": 0.24132600993711853,
+      "tau_local_med_sols": 82.46937223476571,
+      "p_hit_mean": 0.7040498646924828,
+      "ll_max": 1.4352150275706164
+    },
+    "Model_B_yonly_TGO20": {
+      "logZ": -12.470113742464186,
+      "ess": 56.554656948583656,
+      "lambda_mean_my": 15.866888888027951,
+      "lambda_med_my": 16.56040585799181,
+      "lambda_q05_my": 10.108967779684626,
+      "lambda_q95_my": 19.63076729226735,
+      "c_glob_mean_ppbv": 0.022893837127764372,
+      "c_tail_mean_ppbv": 0.3869322148125841,
+      "tau_local_med_sols": 122.09730128427148,
+      "p_hit_mean": 0.9144768500510815,
+      "ll_max": -3.196562191383352
+    },
+    "Model_B_joint_eff1": {
+      "logZ": -35.96515195111974,
+      "ess": 9.544220785495822,
+      "lambda_mean_my": 2.19610404842024,
+      "lambda_med_my": 2.238978379896078,
+      "lambda_q05_my": 1.4487997877372119,
+      "lambda_q95_my": 3.1699500533826512,
+      "c_glob_mean_ppbv": 0.034198022169814275,
+      "c_tail_mean_ppbv": 0.4455069075123941,
+      "tau_local_med_sols": 144.78055251144687,
+      "p_hit_mean": 0.3620874645573281,
+      "ll_max": -25.223499264173288
+    },
+    "Model_B_joint_eff05": {
+      "logZ": -28.749630933029202,
+      "ess": 21.749210059652412,
+      "lambda_mean_my": 3.806714381803456,
+      "lambda_med_my": 3.5809759324726977,
+      "lambda_q05_my": 2.2390924700085755,
+      "lambda_q95_my": 5.628571911934476,
+      "c_glob_mean_ppbv": 0.02742740324326382,
+      "c_tail_mean_ppbv": 0.43385711927732423,
+      "tau_local_med_sols": 138.8012925541706,
+      "p_hit_mean": 0.5225880051968339,
+      "ll_max": -18.599691191370376
+    },
+    "Model_C_pure": {
+      "logZ": -19.63532601969868,
+      "beta_post": [
+        0.3896910045248318,
+        0.0297883875848025,
+        -3.287539146931348e-05,
+        -0.0057365445625968585,
+        0.04075553127485341,
+        0.020078727231632437,
+        -0.08039070384430104
+      ],
+      "beta_sd": [
+        0.02612056487737172,
+        0.0292336746544309,
+        0.027892146276082184,
+        0.030885997482070125,
+        0.0326793283273773,
+        0.029844739164345702,
+        0.021483671282056572
+      ],
+      "chi2": 46.91882770224173,
+      "dof": 14,
+      "r2_weighted": 0.27974200237795355,
+      "covariate_names": [
+        "intercept",
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_C_zero_offset": {
+      "logZ": -127.27760155735145,
+      "beta_post": [
+        0.11084851431432513,
+        0.0064983788677550605,
+        0.010847433700035948,
+        -0.027945109452449404,
+        -0.05588210128025411,
+        -0.04564585905858878
+      ],
+      "beta_sd": [
+        0.028724313734865562,
+        0.02788871044052746,
+        0.030865987307088626,
+        0.03235325525557019,
+        0.02940721598302775,
+        0.021357067064850636
+      ],
+      "chi2": 269.6093526306279,
+      "dof": 15,
+      "r2_weighted": -3.1388138190126638,
+      "covariate_names": [
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_AC_joint": {
+      "logZ": -12.069618057980138,
+      "c0_mean": 0.44728800751965714,
+      "a_s_mean": 0.24587744937661685,
+      "r_dn_geom_mean": 17.246584994338086
+    },
+    "bayes_factors": {
+      "lnB_A_over_M0zero": 120.21619000197256,
+      "lnB_A_over_M0const": 5.248010428958697,
+      "lnB_A_over_B_yonly": -1.3192137544465012,
+      "lnB_A_over_Cpure": 13.495428485995227,
+      "lnB_A_over_Czero": 121.13770402364798,
+      "lnB_AC_over_Cpure": 7.565707961718543,
+      "lnB_AC_over_A": -5.929720524276684,
+      "lnB_B_yonly_over_M0const": 6.567224183405198,
+      "lnB_Cpure_over_M0const": -8.24741805703653,
+      "lnB_A_night_seas_over_M0const_night": 1.7538902725153553,
+      "lnB_M0zero_over_M0const_with_TGO20": -42.84852786900362,
+      "lnB_M0zero_over_M0const_with_TGO50": -91.62907311133155
+    }
+  },
+  "sensitivity_22sols_quad_sem": {
+    "n_obs": 22,
+    "n_day": 3,
+    "n_night": 19,
+    "weighted_mean_night_ppbv": 0.8639518642889782,
+    "weighted_mean_day_ppbv": 0.10163036703662504,
+    "M0_zero": {
+      "logZ": -8557.200639878349,
+      "chi2": 17168.85844563593,
+      "n": 22
+    },
+    "M0_const": {
+      "logZ": -7942.013542648265,
+      "c0_mean": 0.8169096730962138,
+      "c0_sd": 0.023214974542941025,
+      "c0_map": 0.8168498168498168
+    },
+    "M0_const_TGO50": {
+      "logZ": -8051.909715900058,
+      "c0_mean": 0.6720361422086085,
+      "c0_sd": 0.021056079298351103,
+      "c0_map": 0.6717948717948717
+    },
+    "M0_const_TGO20": {
+      "logZ": -8297.81163278122,
+      "c0_mean": 0.3480154156181651,
+      "c0_sd": 0.015152365349000559,
+      "c0_map": 0.34798534798534797
+    },
+    "Model_A": {
+      "logZ": -7695.239275980621,
+      "c0_mean": 0.8050055227490243,
+      "a_s_mean": 0.876513397962462,
+      "a_s_sd": 0.050156970339495184,
+      "phi_s_deg_mean": 47.85467615423154,
+      "r_dn_geom_mean": 14.047526750257022,
+      "log_r_dn_sd": 0.7074069102995577,
+      "r_dn_q05": 4.405522242228967,
+      "r_dn_q50": 12.55274202740337,
+      "r_dn_q95": 44.25605494756957,
+      "ll_max": -7688.829020935536,
+      "map_params": {
+        "c0": 0.8101145779995061,
+        "a_s": 0.8585885986685753,
+        "phi_s_deg": 46.35081443935633,
+        "r_dn": 8.301764612667117
+      }
+    },
+    "Model_A_night_seasonal": {
+      "logZ": -7697.02846754103,
+      "c0_mean": 0.8051286454737481,
+      "a_s_mean": 0.8765934802090762,
+      "a_s_sd": 0.04979533713038564,
+      "phi_s_deg_mean": 47.84832079892369,
+      "r_dn_geom_mean": 1.0,
+      "log_r_dn_sd": 0.0,
+      "r_dn_q05": 1.0,
+      "r_dn_q50": 1.0,
+      "r_dn_q95": 1.0,
+      "ll_max": -7691.039748433654,
+      "map_params": {
+        "c0": 0.8054166049555034,
+        "a_s": 0.8768718261271715,
+        "phi_s_deg": 47.9089093208313,
+        "r_dn": 1.0
+      }
+    },
+    "Model_B_yonly": {
+      "logZ": -25.711322210338373,
+      "ess": 248.75858539839615,
+      "lambda_mean_my": 6.771758834600151,
+      "lambda_med_my": 5.29563517918314,
+      "lambda_q05_my": 0.3051717459446711,
+      "lambda_q95_my": 17.66314763069166,
+      "c_glob_mean_ppbv": 0.37555115035584924,
+      "c_tail_mean_ppbv": 11.008347091312366,
+      "tau_local_med_sols": 7.27656593147689,
+      "p_hit_mean": 0.07715724487683125,
+      "ll_max": -20.596729640512223
+    },
+    "Model_B_yonly_TGO20": {
+      "logZ": -38.59605840685806,
+      "ess": 75.22447979105762,
+      "lambda_mean_my": 14.659042173202936,
+      "lambda_med_my": 15.46254105970906,
+      "lambda_q05_my": 8.1676811997151,
+      "lambda_q95_my": 19.496253927045377,
+      "c_glob_mean_ppbv": 0.018624483286306465,
+      "c_tail_mean_ppbv": 1.492374599844522,
+      "tau_local_med_sols": 106.53085042639185,
+      "p_hit_mean": 0.869224457810752,
+      "ll_max": -29.74905813993223
+    },
+    "Model_B_joint_eff1": {
+      "logZ": -58.812932030051165,
+      "ess": 16.341575181840657,
+      "lambda_mean_my": 1.9905447068888367,
+      "lambda_med_my": 1.9400041614221875,
+      "lambda_q05_my": 1.3080977816276138,
+      "lambda_q95_my": 2.748137841393431,
+      "c_glob_mean_ppbv": 0.03662211858498295,
+      "c_tail_mean_ppbv": 1.9328999489077847,
+      "tau_local_med_sols": 143.75679297982873,
+      "p_hit_mean": 0.3329052958395604,
+      "ll_max": -48.40215191625891
+    },
+    "Model_B_joint_eff05": {
+      "logZ": -52.32756433087686,
+      "ess": 17.63183874762596,
+      "lambda_mean_my": 3.334852163850295,
+      "lambda_med_my": 3.2859791348253267,
+      "lambda_q05_my": 2.322458751194023,
+      "lambda_q95_my": 4.694265580844094,
+      "c_glob_mean_ppbv": 0.027681808293461414,
+      "c_tail_mean_ppbv": 1.7872773145678718,
+      "tau_local_med_sols": 140.5372954370348,
+      "p_hit_mean": 0.4837746864758172,
+      "ll_max": -42.2535021737632
+    },
+    "Model_C_pure": {
+      "logZ": -7798.268480994915,
+      "beta_post": [
+        0.895976587883664,
+        -0.15484440760834903,
+        -0.08645202943388548,
+        -0.090514125981327,
+        -0.2157927204618342,
+        0.1302927101960256,
+        -0.2320043203315094
+      ],
+      "beta_sd": [
+        0.024599905745226316,
+        0.027841354178812987,
+        0.02571729374464973,
+        0.028491588604763796,
+        0.03166962770174223,
+        0.02743586030145846,
+        0.018379774887586037
+      ],
+      "chi2": 15606.156742745172,
+      "dof": 15,
+      "r2_weighted": 0.02036597906034121,
+      "covariate_names": [
+        "intercept",
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_C_zero_offset": {
+      "logZ": -8457.842764480683,
+      "beta_post": [
+        0.007822227575975437,
+        -0.07243413246238524,
+        -0.05485224876546857,
+        -0.41020062739238716,
+        -0.0286027002744387,
+        -0.13463590186829602
+      ],
+      "beta_sd": [
+        0.027480799236670257,
+        0.02571441363946784,
+        0.0284747594003634,
+        0.031216577820009396,
+        0.027086784814550804,
+        0.018184316184470035
+      ],
+      "chi2": 16933.364053453508,
+      "dof": 16,
+      "r2_weighted": -0.06294584817823434,
+      "covariate_names": [
+        "delta_fop",
+        "fop_mean",
+        "delta_fot",
+        "delta_lpt_slope",
+        "sol_drift",
+        "cell_memory"
+      ]
+    },
+    "Model_AC_joint": {
+      "logZ": -7180.465101524608,
+      "c0_mean": 1.093402183181129,
+      "a_s_mean": 0.9856150126891501,
+      "r_dn_geom_mean": 24.24160044173644
+    },
+    "bayes_factors": {
+      "lnB_A_over_M0zero": 861.961363897728,
+      "lnB_A_over_M0const": 246.77426666764404,
+      "lnB_A_over_B_yonly": -7669.527953770283,
+      "lnB_A_over_Cpure": 103.02920501429435,
+      "lnB_A_over_Czero": 762.6034885000627,
+      "lnB_AC_over_Cpure": 617.8033794703069,
+      "lnB_AC_over_A": 514.7741744560126,
+      "lnB_B_yonly_over_M0const": 7916.302220437927,
+      "lnB_Cpure_over_M0const": 143.7450616533497,
+      "lnB_A_night_seas_over_M0const_night": 216.1649247217474,
+      "lnB_M0zero_over_M0const_with_TGO20": -259.38900709712834,
+      "lnB_M0zero_over_M0const_with_TGO50": -505.2909239782912
+    }
+  },
+  "webster2018_table1_check": {
+    "n_obs": 10,
+    "M0_zero": {
+      "logZ": -100.76119767410718,
+      "chi2": 232.3833829212682,
+      "n": 10
+    },
+    "M0_const": {
+      "logZ": -3.569810805141805,
+      "c0_mean": 0.36341278048446213,
+      "c0_sd": 0.02556487628047517,
+      "c0_map": 0.36336996336996336
+    },
+    "Model_A_seasonal": {
+      "logZ": -1.6581342725518056,
+      "c0_mean": 0.38927864930515765,
+      "a_s_mean": 0.29516573033854043,
+      "a_s_sd": 0.09692133101875738,
+      "phi_s_deg_mean": 195.5664543498046,
+      "r_dn_geom_mean": 1.0,
+      "log_r_dn_sd": 0.0,
+      "r_dn_q05": 1.0,
+      "r_dn_q50": 1.0,
+      "r_dn_q95": 1.0,
+      "ll_max": 1.8731204917646105,
+      "map_params": {
+        "c0": 0.3944953833695742,
+        "a_s": 0.31221291329711676,
+        "phi_s_deg": 194.4780469313264,
+        "r_dn": 1.0
+      }
+    },
+    "lnB_A_over_M0const": 1.9116765325899996,
+    "lnB_A_over_M0zero": 99.10306340155537
+  },
+  "tgo_compatibility_bounds": {
+    "U_TGO_20pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.013112426476137432,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585895e-05,
+        "max_tau_chem_my_if_gale_only": 70.3214575461,
+        "max_tau_chem_my_if_global": 0.013112426476137432,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.04550531390652995,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.005244970590454972,
+        "max_f_emit_at_photolytic_300yr": 3.2781066190343574e-05,
+        "max_tau_chem_my_if_gale_only": 28.12858301844,
+        "max_tau_chem_my_if_global": 0.005244970590454972,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.11376328476632488,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.001311242647613743,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585894e-06,
+        "max_tau_chem_my_if_gale_only": 7.03214575461,
+        "max_tau_chem_my_if_global": 0.001311242647613743,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.45505313906529954,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.0005244970590454972,
+        "max_f_emit_at_photolytic_300yr": 3.2781066190343573e-06,
+        "max_tau_chem_my_if_gale_only": 2.812858301844,
+        "max_tau_chem_my_if_global": 0.0005244970590454972,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 1.137632847663249,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    },
+    "U_TGO_50pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.03278106619034358,
+        "max_f_emit_at_photolytic_300yr": 0.00020488166368964737,
+        "max_tau_chem_my_if_gale_only": 175.80364386525002,
+        "max_tau_chem_my_if_global": 0.03278106619034358,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.04550531390652995,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.013112426476137432,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585895e-05,
+        "max_tau_chem_my_if_gale_only": 70.3214575461,
+        "max_tau_chem_my_if_global": 0.013112426476137432,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.11376328476632488,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.003278106619034358,
+        "max_f_emit_at_photolytic_300yr": 2.0488166368964738e-05,
+        "max_tau_chem_my_if_gale_only": 17.580364386525,
+        "max_tau_chem_my_if_global": 0.003278106619034358,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.45505313906529954,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.001311242647613743,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585894e-06,
+        "max_tau_chem_my_if_gale_only": 7.03214575461,
+        "max_tau_chem_my_if_global": 0.001311242647613743,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 1.137632847663249,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    },
+    "U_TGO_100pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.06556213238068716,
+        "max_f_emit_at_photolytic_300yr": 0.00040976332737929473,
+        "max_tau_chem_my_if_gale_only": 351.60728773050005,
+        "max_tau_chem_my_if_global": 0.06556213238068716,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.04550531390652995,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.026224852952274863,
+        "max_f_emit_at_photolytic_300yr": 0.0001639053309517179,
+        "max_tau_chem_my_if_gale_only": 140.6429150922,
+        "max_tau_chem_my_if_global": 0.026224852952274863,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.11376328476632488,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.006556213238068716,
+        "max_f_emit_at_photolytic_300yr": 4.0976332737929476e-05,
+        "max_tau_chem_my_if_gale_only": 35.16072877305,
+        "max_tau_chem_my_if_global": 0.006556213238068716,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.45505313906529954,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.002622485295227486,
+        "max_f_emit_at_photolytic_300yr": 1.6390533095171787e-05,
+        "max_tau_chem_my_if_gale_only": 14.06429150922,
+        "max_tau_chem_my_if_global": 0.002622485295227486,
+        "gale_area_fraction": 0.00018646408839779005,
+        "c_glob_ppbv_if_gale_only_photolytic": 1.137632847663249,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    }
+  },
+  "tgo_compatibility_bounds_gale_circle_18627km2": {
+    "U_TGO_20pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.013112426476137432,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585895e-05,
+        "max_tau_chem_my_if_gale_only": 101.93429060380987,
+        "max_tau_chem_my_if_global": 0.013112426476137432,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.03139277255028445,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.005244970590454972,
+        "max_f_emit_at_photolytic_300yr": 3.2781066190343574e-05,
+        "max_tau_chem_my_if_gale_only": 40.77371624152394,
+        "max_tau_chem_my_if_global": 0.005244970590454972,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.07848193137571113,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.001311242647613743,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585894e-06,
+        "max_tau_chem_my_if_gale_only": 10.193429060380986,
+        "max_tau_chem_my_if_global": 0.001311242647613743,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.31392772550284453,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.0005244970590454972,
+        "max_f_emit_at_photolytic_300yr": 3.2781066190343573e-06,
+        "max_tau_chem_my_if_gale_only": 4.077371624152394,
+        "max_tau_chem_my_if_global": 0.0005244970590454972,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.7848193137571112,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    },
+    "U_TGO_50pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.03278106619034358,
+        "max_f_emit_at_photolytic_300yr": 0.00020488166368964737,
+        "max_tau_chem_my_if_gale_only": 254.83572650952468,
+        "max_tau_chem_my_if_global": 0.03278106619034358,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.03139277255028445,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.013112426476137432,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585895e-05,
+        "max_tau_chem_my_if_gale_only": 101.93429060380987,
+        "max_tau_chem_my_if_global": 0.013112426476137432,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.07848193137571113,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.003278106619034358,
+        "max_f_emit_at_photolytic_300yr": 2.0488166368964738e-05,
+        "max_tau_chem_my_if_gale_only": 25.483572650952468,
+        "max_tau_chem_my_if_global": 0.003278106619034358,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.31392772550284453,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.001311242647613743,
+        "max_f_emit_at_photolytic_300yr": 8.195266547585894e-06,
+        "max_tau_chem_my_if_gale_only": 10.193429060380986,
+        "max_tau_chem_my_if_global": 0.001311242647613743,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.7848193137571112,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    },
+    "U_TGO_100pptv": {
+      "h_night_20m": {
+        "flux_mol_m2_s": 61648527753.98265,
+        "flux_kg_m2_sol": 1.4576996373853163e-10,
+        "flux_tonnes_km2_earth_yr": 5.1817939330868915e-05,
+        "max_f_emit_times_tau_my": 0.06556213238068716,
+        "max_f_emit_at_photolytic_300yr": 0.00040976332737929473,
+        "max_tau_chem_my_if_gale_only": 509.67145301904935,
+        "max_tau_chem_my_if_global": 0.06556213238068716,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.03139277255028445,
+        "c_glob_ppbv_if_global_photolytic": 244.04331309872362
+      },
+      "h_night_50m": {
+        "flux_mol_m2_s": 154121319384.95663,
+        "flux_kg_m2_sol": 3.6442490934632913e-10,
+        "flux_tonnes_km2_earth_yr": 0.0001295448483271723,
+        "max_f_emit_times_tau_my": 0.026224852952274863,
+        "max_f_emit_at_photolytic_300yr": 0.0001639053309517179,
+        "max_tau_chem_my_if_gale_only": 203.86858120761974,
+        "max_tau_chem_my_if_global": 0.026224852952274863,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.07848193137571113,
+        "c_glob_ppbv_if_global_photolytic": 610.1082827468091
+      },
+      "h_night_200m": {
+        "flux_mol_m2_s": 616485277539.8265,
+        "flux_kg_m2_sol": 1.4576996373853165e-09,
+        "flux_tonnes_km2_earth_yr": 0.0005181793933086892,
+        "max_f_emit_times_tau_my": 0.006556213238068716,
+        "max_f_emit_at_photolytic_300yr": 4.0976332737929476e-05,
+        "max_tau_chem_my_if_gale_only": 50.967145301904935,
+        "max_tau_chem_my_if_global": 0.006556213238068716,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.31392772550284453,
+        "c_glob_ppbv_if_global_photolytic": 2440.4331309872364
+      },
+      "h_night_500m": {
+        "flux_mol_m2_s": 1541213193849.5664,
+        "flux_kg_m2_sol": 3.644249093463291e-09,
+        "flux_tonnes_km2_earth_yr": 0.001295448483271723,
+        "max_f_emit_times_tau_my": 0.002622485295227486,
+        "max_f_emit_at_photolytic_300yr": 1.6390533095171787e-05,
+        "max_tau_chem_my_if_gale_only": 20.38685812076197,
+        "max_tau_chem_my_if_global": 0.002622485295227486,
+        "gale_area_fraction": 0.00012863606935865942,
+        "c_glob_ppbv_if_gale_only_photolytic": 0.7848193137571112,
+        "c_glob_ppbv_if_global_photolytic": 6101.082827468091
+      }
+    }
+  },
+  "eddy_diffusion_post_2019_spike_ppbv": {
+    "mass_1t": 0.0003305001648152906,
+    "mass_10t": 0.0033050016481529065,
+    "mass_50t": 0.01652500824076453,
+    "mass_200t": 0.06610003296305812
+  },
+  "spectral_line_audit_bg": {
+    "delta_e_ppbv": {
+      "night_mean_atm_ppbv": 0.5261122560018592,
+      "night_sem_atm_ppbv": 0.07973924155380246,
+      "day_mean_atm_ppbv": -0.38130792702694066,
+      "day_sem_atm_ppbv": 0.24057657992490053
+    },
+    "delta_f_ppbv": {
+      "night_mean_atm_ppbv": 0.2753251988371521,
+      "night_sem_atm_ppbv": 0.0730164060181179,
+      "day_mean_atm_ppbv": -0.01035773309818117,
+      "day_sem_atm_ppbv": 0.2041691042897355
+    },
+    "delta_2g_ppbv": {
+      "night_mean_atm_ppbv": 0.9759528835213034,
+      "night_sem_atm_ppbv": 0.15504179363718104,
+      "day_mean_atm_ppbv": 0.8117338435126796,
+      "day_sem_atm_ppbv": 0.33030847497384613
+    }
+  },
+  "sol_table": [
+    {
+      "sol": 573.08,
+      "ls_deg": 103.64337935960873,
+      "ltst_hr": 1.9200000000009823,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.26007681150252293,
+      "ch4_atm_emp_sem_ppbv": 0.11423146481635965,
+      "ch4_atm_quad_sem_ppbv": 0.11545203903926003,
+      "delta_fop_mbar": -0.00992810457516402,
+      "fop_mean_mbar": 2.46275816993464,
+      "delta_fot_c": -0.006861663398687767,
+      "delta_lpt_slope_c_hr": 1.5584911469466458
+    },
+    {
+      "sol": 684.06,
+      "ls_deg": 158.82268548055404,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.6870413837536498,
+      "ch4_atm_emp_sem_ppbv": 0.12878107394987798,
+      "ch4_atm_quad_sem_ppbv": 0.1083925241897881,
+      "delta_fop_mbar": 0.013473076923077532,
+      "fop_mean_mbar": 2.745775,
+      "delta_fot_c": -0.08305065384615062,
+      "delta_lpt_slope_c_hr": -0.06109758976889179
+    },
+    {
+      "sol": 965.99,
+      "ls_deg": 331.76796530951145,
+      "ltst_hr": 23.76000000000022,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.547631460303034,
+      "ch4_atm_emp_sem_ppbv": 0.1114254989194699,
+      "ch4_atm_quad_sem_ppbv": 0.1063815374807433,
+      "delta_fop_mbar": -0.0273038461538464,
+      "fop_mean_mbar": 3.799178846153846,
+      "delta_fot_c": 0.001803615384616819,
+      "delta_lpt_slope_c_hr": 0.07038905027993168
+    },
+    {
+      "sol": 1086.06,
+      "ls_deg": 32.95852914353446,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.34621077134283157,
+      "ch4_atm_emp_sem_ppbv": 0.1002446786159585,
+      "ch4_atm_quad_sem_ppbv": 0.10510204944185902,
+      "delta_fop_mbar": -0.036299145299145685,
+      "fop_mean_mbar": 4.481927350427352,
+      "delta_fot_c": 0.040046692307690535,
+      "delta_lpt_slope_c_hr": 0.199251548221675
+    },
+    {
+      "sol": 1169.02,
+      "ls_deg": 70.70984004340107,
+      "ltst_hr": 0.47999999999956344,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.2529578065476849,
+      "ch4_atm_emp_sem_ppbv": 0.07956030765475991,
+      "ch4_atm_quad_sem_ppbv": 0.07890246915222611,
+      "delta_fop_mbar": -0.015500000000000291,
+      "fop_mean_mbar": 4.627176923076924,
+      "delta_fot_c": 0.10495338461537784,
+      "delta_lpt_slope_c_hr": 0.0048499190047380965
+    },
+    {
+      "sol": 1322.0,
+      "ls_deg": 142.64882321217658,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.7184518086998554,
+      "ch4_atm_emp_sem_ppbv": 0.1468179567127032,
+      "ch4_atm_quad_sem_ppbv": 0.12924858782581614,
+      "delta_fop_mbar": -0.003934615384616258,
+      "fop_mean_mbar": 5.028805769230768,
+      "delta_fot_c": 0.08090134615383704,
+      "delta_lpt_slope_c_hr": 1.4818946296787383
+    },
+    {
+      "sol": 1451.06,
+      "ls_deg": 216.8401715020404,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.5771330120863518,
+      "ch4_atm_emp_sem_ppbv": 0.1033865902303428,
+      "ch4_atm_quad_sem_ppbv": 0.08780092723070705,
+      "delta_fop_mbar": 0.022415384615384504,
+      "fop_mean_mbar": 5.0618923076923075,
+      "delta_fot_c": 0.11324107692308161,
+      "delta_lpt_slope_c_hr": 0.06958112153679907
+    },
+    {
+      "sol": 1527.06,
+      "ls_deg": 266.037646917004,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.2687889039179089,
+      "ch4_atm_emp_sem_ppbv": 0.09262879043051601,
+      "ch4_atm_quad_sem_ppbv": 0.09710043874690015,
+      "delta_fop_mbar": -0.007988461538462666,
+      "fop_mean_mbar": 5.353828846153846,
+      "delta_fot_c": -0.0585637307692366,
+      "delta_lpt_slope_c_hr": -0.832297977538327
+    },
+    {
+      "sol": 1579.0,
+      "ls_deg": 298.99408210564627,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.22978168005540794,
+      "ch4_atm_emp_sem_ppbv": 0.08226808366267876,
+      "ch4_atm_quad_sem_ppbv": 0.08792647804175809,
+      "delta_fop_mbar": 0.12411923076922982,
+      "fop_mean_mbar": 5.799394230769231,
+      "delta_fot_c": 0.08759599999999779,
+      "delta_lpt_slope_c_hr": 0.5185026183331258
+    },
+    {
+      "sol": 1709.0,
+      "ls_deg": 10.994383839016223,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.3027787655307162,
+      "ch4_atm_emp_sem_ppbv": 0.11417624612672021,
+      "ch4_atm_quad_sem_ppbv": 0.09826163934174088,
+      "delta_fop_mbar": 0.019673076923077737,
+      "fop_mean_mbar": 6.204421153846154,
+      "delta_fot_c": -0.04504873076923133,
+      "delta_lpt_slope_c_hr": -0.2907978217560897
+    },
+    {
+      "sol": 2076.06,
+      "ls_deg": 189.99669085586004,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.3925096170637933,
+      "ch4_atm_emp_sem_ppbv": 0.1118566473273927,
+      "ch4_atm_quad_sem_ppbv": 0.10942114095033581,
+      "delta_fop_mbar": 0.15161384615384588,
+      "fop_mean_mbar": 3.348403076923077,
+      "delta_fot_c": -0.09217202692308035,
+      "delta_lpt_slope_c_hr": -0.27145239964717766
+    },
+    {
+      "sol": 2442.16,
+      "ls_deg": 41.73049248508562,
+      "ltst_hr": 3.8399999999965075,
+      "is_day": false,
+      "ch4_atm_ppbv": 20.59219503929821,
+      "ch4_atm_emp_sem_ppbv": 0.1813478327181268,
+      "ch4_atm_quad_sem_ppbv": 0.1587678316116145,
+      "delta_fop_mbar": -0.019643269230769533,
+      "fop_mean_mbar": 4.126959134615384,
+      "delta_fot_c": -0.06086958974358936,
+      "delta_lpt_slope_c_hr": -0.20411255388379812
+    },
+    {
+      "sol": 2446.08,
+      "ls_deg": 43.53197192185331,
+      "ltst_hr": 1.9199999999982538,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.029130201324223604,
+      "ch4_atm_emp_sem_ppbv": 0.09422131164768607,
+      "ch4_atm_quad_sem_ppbv": 0.08173580689269108,
+      "delta_fop_mbar": 0.00166923076923009,
+      "fop_mean_mbar": 4.1564538461538465,
+      "delta_fot_c": -0.09966961538462016,
+      "delta_lpt_slope_c_hr": -0.024859189397101245
+    },
+    {
+      "sol": 2615.48,
+      "ls_deg": 120.91582160474246,
+      "ltst_hr": 11.520000000000437,
+      "is_day": true,
+      "ch4_atm_ppbv": 0.08900908470305978,
+      "ch4_atm_emp_sem_ppbv": 0.20097618199601913,
+      "ch4_atm_quad_sem_ppbv": 0.18021525160546145,
+      "delta_fop_mbar": -0.12917802197802253,
+      "fop_mean_mbar": 5.570496703296703,
+      "delta_fot_c": -0.15440481684981933,
+      "delta_lpt_slope_c_hr": -0.019146388559793892
+    },
+    {
+      "sol": 2627.0,
+      "ls_deg": 126.50986159262986,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.6567927820006525,
+      "ch4_atm_emp_sem_ppbv": 0.13611297355061142,
+      "ch4_atm_quad_sem_ppbv": 0.13020944782070076,
+      "delta_fop_mbar": -0.0134730769230762,
+      "fop_mean_mbar": 4.812640384615385,
+      "delta_fot_c": -0.03670153846153568,
+      "delta_lpt_slope_c_hr": 0.25478391506970943
+    },
+    {
+      "sol": 2644.51,
+      "ls_deg": 135.18801615134333,
+      "ltst_hr": 12.240000000005239,
+      "is_day": true,
+      "ch4_atm_ppbv": 0.12368639695730224,
+      "ch4_atm_emp_sem_ppbv": 0.2548678546148585,
+      "ch4_atm_quad_sem_ppbv": 0.25505377615827834,
+      "delta_fop_mbar": -0.1061835164835152,
+      "fop_mean_mbar": 5.709877472527473,
+      "delta_fot_c": 0.021203225274717852,
+      "delta_lpt_slope_c_hr": 3.340441554719375
+    },
+    {
+      "sol": 2900.0,
+      "ls_deg": 288.9093492713538,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.6188084599017739,
+      "ch4_atm_emp_sem_ppbv": 0.09057864704151193,
+      "ch4_atm_quad_sem_ppbv": 0.09946333530250687,
+      "delta_fop_mbar": 0.02379182608695718,
+      "fop_mean_mbar": 5.3316480869565215,
+      "delta_fot_c": -0.09998183304347208,
+      "delta_lpt_slope_c_hr": 1.3405162762662346
+    },
+    {
+      "sol": 2998.0,
+      "ls_deg": 346.1610587579633,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.5661992779984112,
+      "ch4_atm_emp_sem_ppbv": 0.12308634301483554,
+      "ch4_atm_quad_sem_ppbv": 0.10686657663775037,
+      "delta_fop_mbar": 0.07220416666666818,
+      "fop_mean_mbar": 5.581693750000001,
+      "delta_fot_c": -0.03417787499999747,
+      "delta_lpt_slope_c_hr": 1.0599432482852726
+    },
+    {
+      "sol": 3282.06,
+      "ls_deg": 119.94402540500118,
+      "ltst_hr": 1.4399999999986903,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.6515763255112312,
+      "ch4_atm_emp_sem_ppbv": 0.1420507427080421,
+      "ch4_atm_quad_sem_ppbv": 0.12300948680453709,
+      "delta_fop_mbar": 0.015189999999999593,
+      "fop_mean_mbar": 6.055645,
+      "delta_fot_c": -0.036905426153843734,
+      "delta_lpt_slope_c_hr": -0.7146542994127842
+    },
+    {
+      "sol": 3959.28,
+      "ls_deg": 124.11106463820533,
+      "ltst_hr": 6.720000000004802,
+      "is_day": true,
+      "ch4_atm_ppbv": 0.10235565588030739,
+      "ch4_atm_emp_sem_ppbv": 0.13729145560922076,
+      "ch4_atm_quad_sem_ppbv": 0.12096644800316221,
+      "delta_fop_mbar": -0.14515153846153783,
+      "fop_mean_mbar": 2.6705642307692306,
+      "delta_fot_c": -0.31024093538461983,
+      "delta_lpt_slope_c_hr": -0.15149770650436123
+    },
+    {
+      "sol": 4035.0,
+      "ls_deg": 163.15686486163247,
+      "ltst_hr": 0.0,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.5556820643340288,
+      "ch4_atm_emp_sem_ppbv": 0.1769498229890104,
+      "ch4_atm_quad_sem_ppbv": 0.16698438545265698,
+      "delta_fop_mbar": 0.02188599999999985,
+      "fop_mean_mbar": 2.6835270000000007,
+      "delta_fot_c": -0.054950120000007985,
+      "delta_lpt_slope_c_hr": -0.7972011182310577
+    },
+    {
+      "sol": 4101.04,
+      "ls_deg": 201.60537482452546,
+      "ltst_hr": 0.9599999999991269,
+      "is_day": false,
+      "ch4_atm_ppbv": 0.3367046719208648,
+      "ch4_atm_emp_sem_ppbv": 0.11082774375943327,
+      "ch4_atm_quad_sem_ppbv": 0.10520906149926079,
+      "delta_fop_mbar": 0.03975749999999989,
+      "fop_mean_mbar": 2.87454125,
+      "delta_fot_c": 0.07464637500000038,
+      "delta_lpt_slope_c_hr": -0.6535272506552062
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this analysis, code, or audit artifacts, please cite it as below."
+title: "Mars Atmospheric Methane Disequilibrium: Pre-Registered Bayesian Audit of MSL SAM-TLS L2 Data & ExoMars TGO Upper Limits"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mars-methane-msl-tgo-2026"
+keywords:
+  - Mars
+  - methane
+  - MSL Curiosity
+  - SAM-TLS
+  - ExoMars TGO
+  - Bayesian model comparison
+  - atmospheric disequilibrium
+abstract: >-
+  Pre-registered, pre-unblinding-frozen Bayesian model comparison and
+  instrumental systematic audit of 22 Level-2 enriched MSL Curiosity SAM-TLS
+  runs (Sol 573-4101, Zenodo 21431241) jointly with ExoMars TGO ACS/NOMAD
+  upper limits. Directed by Ricardo Pinho; analysis and independent blind
+  CLEAN_ROOM refereeing performed by AI agents; numbers reproduced bit-for-bit
+  from a fresh clone. Not externally peer-reviewed.
