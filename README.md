@@ -1,8 +1,10 @@
 # Mars Atmospheric Methane Disequilibrium: Pre-Registered Bayesian Audit of MSL SAM-TLS L2 Data & ExoMars TGO Upper Limits
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158957.svg)](https://doi.org/10.5281/zenodo.25158957)
+
 **Author:** Ricardo Pinho ([ORCID: 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))  
 **Status:** Independent blind `CLEAN_ROOM` referee **R2 VERDICT: ACCEPT** (15/15 tests passing; byte-for-byte reproducible from a fresh clone). Not externally peer-reviewed.  
-**Zenodo DOI:** *(minting in progress)*
+**Zenodo DOI:** [10.5281/zenodo.25158957](https://doi.org/10.5281/zenodo.25158957) (Concept DOI: [10.5281/zenodo.25158956](https://doi.org/10.5281/zenodo.25158956))
 
 ---
 
@@ -63,6 +65,23 @@ python -m src.swarm_controls
 - **MSL SAM-TLS L2 Enriched Workbook:** Webster, C. R., Zenodo record `21431241` (`TLS-CH4_EnrichmentResults_Zenodo_RedoNov2026.xlsx`, 22 enriched sols, Sol 573–4101).
 - **MSL SAM-TLS Literature:** Webster et al. (2015), *Science* 347, 415–417; Webster et al. (2018), *Science* 360, 1093–1096; Webster et al. (2021), *A&A* 650, A166.
 - **ExoMars TGO Literature:** Korablev et al. (2019), *Nature* 568, 517–520; Montmessin et al. (2021), *A&A* 650, A140; Knutsen et al. (2021), *Icarus* 357, 114266.
+
+---
+
+## Citation
+
+```bibtex
+@dataset{pinho_2026_mars_methane,
+  author       = {Pinho, Ricardo},
+  title        = {{Mars Atmospheric Methane Disequilibrium: Pre-Registered Bayesian Audit of MSL SAM-TLS L2 Data \& ExoMars TGO Upper Limits}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25158957},
+  url          = {https://doi.org/10.5281/zenodo.25158957}
+}
+```
 
 ---
 

@@ -3,7 +3,7 @@
 **Repository:** `rpinho/mars-methane-msl-tgo-2026`  
 **Author:** Ricardo Pinho (ORCID `0009-0006-2744-2599`)  
 **Referee Status:** Independent blind `CLEAN_ROOM` referee **R2 VERDICT: ACCEPT** (`REFEREE_R2.md`), 15/15 pytest passing, bit-for-bit reproducible from a fresh clone. Not externally peer-reviewed.  
-**Zenodo DOI:** *(minting in progress)*
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25158957 (Concept DOI: https://doi.org/10.5281/zenodo.25158956)
 
 ---
 
